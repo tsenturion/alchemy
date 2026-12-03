@@ -1,0 +1,11 @@
+name: Предложить улучшение
+description: Идея для поиска, подбора рецептов или списка дополнений.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Что вы хотели бы добавить или изменить?
+      description: Расскажите, что вы пытаетесь сделать в справочнике и как ваше предложение в этом поможет.
+    validations:
+      required: true
